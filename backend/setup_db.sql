@@ -92,17 +92,28 @@ INSERT INTO courses (name, code, description, duration_years, department, teache
 ('Bachelor of Education', 'BEd', 'Preparation for teaching across all grade levels.', 4, 'College of Education', 2);
 
 -- ─── SAMPLE STUDENTS ─────────────────────────────────────────
-INSERT INTO students (student_id, first_name, last_name, email, phone, date_of_birth, gender, address, course_id, teacher_id, year_level, status) VALUES
-('2026-0001','Alice','Santos','alice.santos@school.edu','09171234567','2003-04-15','female','123 Rizal St, Manila',1,2,2,'active'),
-('2026-0002','Ben','Reyes','ben.reyes@school.edu','09181234567','2002-08-22','male','456 Mabini Ave, QC',1,2,3,'active'),
-('2026-0003','Clara','Gomez','clara.gomez@school.edu','09191234567','2003-11-10','female','789 Luna St, Makati',2,2,2,'active'),
-('2026-0004','Dan','Cruz','dan.cruz@school.edu','09201234567','2001-06-05','male','321 Del Pilar St, Pasig',3,3,4,'active'),
-('2026-0005','Eva','Lim','eva.lim@school.edu','09211234567','2002-03-18','female','654 Aguinaldo Blvd, Taguig',4,3,3,'active'),
-('2025-0006','Frank','Tan','frank.tan@school.edu','09221234567','2001-09-30','male','987 Quezon Blvd, Manila',2,2,4,'active'),
-('2025-0007','Grace','Villanueva','grace.v@school.edu','09231234567','2003-01-25','female','147 P. Burgos St, Caloocan',5,2,2,'active'),
-('2022-0008','Hank','Dela Cruz','hank.dc@school.edu','09241234567','2000-07-12','male','258 Libertad St, Mandaluyong',1,2,4,'inactive'),
-('2026-0009','Iris','Fernandez','iris.f@school.edu','09251234567','2003-05-08','female','369 Edsa, Pasay',3,3,1,'active'),
-('2026-0010','Jake','Mendoza','jake.m@school.edu','09261234567','2002-12-20','male','741 España Blvd, Sampaloc',4,3,2,'active');
+INSERT INTO students
+(student_id, first_name, last_name, email, phone, date_of_birth, gender, address, course_id, teacher_id, year_level, status)
+VALUES
+('2026-0001','Aarav','Sharma','aarav.sharma@dps.edu.in','9876543210','2003-04-15','male','Model Town, Ludhiana, Punjab',1,2,2,'active'),
+
+('2026-0002','Priya','Verma','priya.verma@dps.edu.in','9876543211','2002-08-22','female','Sector 17, Chandigarh',1,2,3,'active'),
+
+('2026-0003','Rahul','Gupta','rahul.gupta@dps.edu.in','9876543212','2003-11-10','male','Connaught Place, New Delhi',2,2,2,'active'),
+
+('2026-0004','Ananya','Singh','ananya.singh@dps.edu.in','9876543213','2001-06-05','female','Civil Lines, Ludhiana, Punjab',3,3,4,'active'),
+
+('2026-0005','Arjun','Patel','arjun.patel@dps.edu.in','9876543214','2002-03-18','male','Satellite Road, Ahmedabad, Gujarat',4,3,3,'active'),
+
+('2025-0006','Sneha','Kumar','sneha.kumar@dps.edu.in','9876543215','2001-09-30','female','Sector 22, Chandigarh',2,2,4,'active'),
+
+('2025-0007','Rohan','Malhotra','rohan.m@dps.edu.in','9876543216','2003-01-25','male','Sarabha Nagar, Ludhiana, Punjab',5,2,2,'active'),
+
+('2022-0008','Neha','Kapoor','neha.k@dps.edu.in','9876543217','2000-07-12','female','Karol Bagh, New Delhi',1,2,4,'inactive'),
+
+('2026-0009','Vikram','Yadav','vikram.y@dps.edu.in','9876543218','2003-05-08','male','Sector 35, Chandigarh',3,3,1,'active'),
+
+('2026-0010','Ishita','Mehta','ishita.m@dps.edu.in','9876543219','2002-12-20','female','BRS Nagar, Ludhiana, Punjab',4,3,2,'active');
 
 -- ─── SAMPLE GRADES ───────────────────────────────────────────
 INSERT INTO grades (student_id, subject, grade, units, semester, remarks, added_by) VALUES
