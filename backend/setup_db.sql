@@ -3,8 +3,8 @@
 -- Run in phpMyAdmin or MySQL CLI
 -- ============================================================
 
-CREATE DATABASE IF NOT EXISTS student_management CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE student_management;
+CREATE DATABASE IF NOT EXISTS freedb_g3W2b9FX CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE freedb_g3W2b9FX;
 
 -- ─── USERS (Auth) ────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS users (
